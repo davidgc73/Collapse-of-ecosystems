@@ -23,11 +23,11 @@ The main objective is to understand how the structure and strength of species in
 
 The project begins with generalized Lotka-Volterra / Darwin interaction systems:
 
-$$
+```math
 \frac{dx_i}{dt}
 =
-x_i\left(r_i+\sum_{j=1}^{n}a_{ij}x_j\right)
-$$
+x_i \left( r_i + \sum_{j=1}^{n} a_{ij}x_j \right)
+```
 
 where:
 
