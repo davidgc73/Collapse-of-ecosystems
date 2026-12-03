@@ -23,11 +23,23 @@ The main objective is to understand how the structure and strength of species in
 
 The project begins with generalized Lotka-Volterra / Darwin interaction systems:
 
-\[
+$$
 \frac{dx_i}{dt}
 =
 x_i\left(r_i+\sum_{j=1}^{n}a_{ij}x_j\right)
-\]
+$$
+
+where:
+
+- $x_i$ represents the population of species $i$.
+- $r_i$ is its intrinsic growth rate.
+- $a_{ij}$ describes the effect of species $j$ on species $i$.
+
+The interaction matrix is defined as:
+
+$$
+A=(a_{ij})_{i,j=1}^{n}
+$$
 
 The mathematical analysis will focus on:
 
